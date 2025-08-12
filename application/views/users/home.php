@@ -1,11 +1,11 @@
 <!-- Masthead -->
-    <header class="masthead text-white text-center" style="">
+    <header class="masthead text-white text-center" style="background-image: url('<?=base_url('assets/users/img/banner.png')?>');">
       <div class="overlay"></div>
       <div class="container" style="">
         <div class="row">
           <div class="col-xl-9 text-left mx-auto">
             <h1 >Dijamin Bersih, Rapi, dan Wangi.</h1>
-              <p class="mb-5" style="margin-top:-10px; font-size: 13px ">Jasa laundry kiloan dan satuan, Kami sudah melayani ratusan pelanggan dari seluruh Lubuk Linggau</p>
+                <p class="mb-5" style="margin-top:-10px; font-size: 13px"><strong>Jasa laundry kiloan dan satuan, Kami sudah melayani ratusan pelanggan dari seluruh Purwokerto</strong></p>
           </div>
           <div class="col-md-10 col-lg-8 col-xl-9 mx-auto">
             <form method="GET" action="<?=base_url('cari')?>">
@@ -64,21 +64,21 @@
       <div class="container-fluid p-0">
         <div class="row no-gutters">
 
-          <div class="col-lg-6 order-lg-2 text-white showcase-img" style="background-image: url('<?=base_url('assets/users/')?>img/mesin_cuci.jpg');"></div>
+          <div class="col-lg-6 order-lg-2 text-white showcase-img" style="background-image: url('<?=base_url('assets/users/')?>img/tumpukan baju.png');"></div>
           <div class="col-lg-6 order-lg-1 my-auto showcase-text">
             <h2>Pakaian Dijamin Bersih</h2>
             <p class="lead mb-0">Pakaian dicuci menggunakan mesin dan detergen terbaik, sehingga dapat membantu mengangkat noda pada pakaian lebih baik.</p>
           </div>
         </div>
         <div class="row no-gutters">
-          <div class="col-lg-6 text-white showcase-img" style="background-image: url('<?=base_url('assets/users/')?>img/setrika.jpg'); "></div>
+          <div class="col-lg-6 text-white showcase-img" style="background-image: url('<?=base_url('assets/users/')?>img/baju rapi.png'); "></div>
           <div class="col-lg-6 my-auto showcase-text">
             <h2>Pakaian Menjadi Rapi</h2>
             <p class="lead mb-0">Pakaian di setrika dengan menggunakan panas strika yang disesuaikan dengan jenis pakaian agar pakaian tetap rapi dan tidak membuat pakaian cepat rusak.</p>
           </div>
         </div>
         <div class="row no-gutters">
-          <div class="col-lg-6 order-lg-2 text-white showcase-img" style="background-image: url('<?=base_url('assets/users/')?>img/parfum.jpg');"></div>
+          <div class="col-lg-6 order-lg-2 text-white showcase-img" style="background-image: url('<?=base_url('assets/users/')?>img/parfum.png');"></div>
           <div class="col-lg-6 order-lg-1 my-auto showcase-text">
             <h2>Pakaian Menjadi Lebih Wangi</h2>
             <p class="lead mb-0">Dicuci Menggunakan pewangi pakaian terbaik yang tidak merusak pakaian dan membuat pakaian wangi lebih lama.</p>

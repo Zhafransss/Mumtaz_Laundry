@@ -18,7 +18,7 @@
           <thead>
             <tr>
               <th>Paket</th>
-              <th>Waktu Proses</th>
+              <th>Waktu Proses (Jam)</th>
               <th>Biaya</th>
               <th>Jenis</th>
               <th width="100px" class="text-center">Aksi</th>

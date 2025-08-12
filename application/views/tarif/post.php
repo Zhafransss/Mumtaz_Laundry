@@ -17,7 +17,7 @@
                 <?=form_error('name', "<small class='text-danger'>",'</small>') ?>
               </div>
               <div class="form-group mb-3">
-                <label class="text-dark">Waktu Proses</label>
+                <label class="text-dark">Waktu Proses (jam)</label>
                 <input type="text" class="form-control" placeholder="Lama Waktu Proses..." name="time" value="<?=set_value('time') ?>">
                 <?=form_error('time',"<small class='text-danger'>",'</small>') ?>
               </div>

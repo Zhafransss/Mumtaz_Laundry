@@ -14,7 +14,7 @@
         <table class="table table-bordered "  width="100%" cellspacing="0" id="dataTable">
           <thead>
               <tr>
-                <th></th>
+                <th>Detail Data</th>
                 <th>No Struk</th>
                 <th>Nama</th>
                 <th style="text-align: center;">Cuci</th>

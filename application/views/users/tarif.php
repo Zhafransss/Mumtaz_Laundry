@@ -15,7 +15,7 @@
                 <tr style="background-color: #3fa1c6; color:#eaeaea">
                   <th width="20px">No</th>
                   <th>Paket</th>
-                  <th>Waktu Proses</th>
+                  <th>Waktu Proses (Jam)</th>
                   <th>Biaya</th>
                 </tr>
               </thead>

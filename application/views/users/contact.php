@@ -15,8 +15,8 @@
               </div>
             </div>
             <ul class="list-group">
-              <li class="list-group-item"><i class="fas fa-phone"></i> 081995862719</li>
-              <li class="list-group-item"><i class="far fa-envelope"></i> danyadhi4149@gmail.com </li>
+              <li class="list-group-item"><i class="fas fa-phone"></i> 085183097701</li>
+              <li class="list-group-item"><i class="far fa-envelope"></i> fchyoga@satuvisiraya.com </li>
             </ul>
             <div class="card text-white mt-3" style="background-color: #3fa1c6">
               <div class="card-header p-1">
@@ -24,9 +24,9 @@
               </div>
             </div>
             <ul class="list-group">
-              <li class="list-group-item"><i class="fa fa-building"></i> My Home</li>
-              <li class="list-group-item"><i class="fa fa-map-marked-alt"></i> Lubuk Linggau</li>
-              <li class="list-group-item"><i class="fa fa-map-marker-alt"></i>  Lubuk Linggau, Sumatera Selatan, Indonesia</li>
+              <li class="list-group-item"><i class="fa fa-building"></i> Mumtaz Laundry</li>
+              <li class="list-group-item"><i class="fa fa-map-marked-alt"></i> Purwokerto</li>
+              <li class="list-group-item"><i class="fa fa-map-marker-alt"></i>  Purwokerto, Jawa Tengah, Indonesia</li>
             </ul>
         </div>
         <div class="col-lg-8">

@@ -8,7 +8,7 @@
   <meta name="description" content="">
   <meta name="author" content="">
 
-  <title>Laundry - Start Bootstrap Theme</title>
+  <title>Mumtaz Laundry</title>
 
   <!-- Bootstrap core CSS -->
   <link href="<?=base_url('assets/users/')?>vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
@@ -36,7 +36,7 @@
   <!-- Navbar -->
     <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top p-3 shadow">
       <div class="container">
-        <a class="navbar-brand font-weight-bold title" href="<?=base_url('')?>">Laundry-in</a>
+        <a class="navbar-brand font-weight-bold title" href="<?=base_url('')?>">Mumtaz Laundry</a>
         <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
           <span class="navbar-toggler-icon"></span>
         </button>
@@ -78,7 +78,7 @@
                 <a href="#" class="text-light font-weight-bold">Kontak</a>
               </li>
             </ul>
-            <p class="text-white small mb-4 mb-lg-0">&copy; Your Website 2019. All Rights Reserved.</p>
+            <p class="text-white small mb-4 mb-lg-0">&copy; Your Website 2025. All Rights Reserved.</p>
           </div>
           <div class="col-lg-6 h-100 text-center text-lg-right mb-auto">
             <h2 class="text-light mb-4">Find Us On</h2>
